@@ -6,6 +6,7 @@ __pycache__/
 *.map
 *.lbl
 *.tap
+!dist/*.tap
 *.bin
 .DS_Store
 
