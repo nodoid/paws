@@ -1,0 +1,19 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+*.o
+*.map
+*.lbl
+*.tap
+*.bin
+.DS_Store
+
+# Vendored emulator and InPAWS sources (separate repositories)
+reference/upstream_oricutron/
+reference/upstream_inpaws/
+
+# Reference disk and tape images
+reference/*.tzx
+reference/*.dsk
+reference/*.zip

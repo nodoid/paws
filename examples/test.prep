@@ -1,0 +1,92 @@
+VOCABULARY
+{
+	1, VERB: "*";
+	255, VERB: "_";
+	14, VERB: "NORTH";
+	15, VERB: "SOUTH";
+	30, VERB: "LOOK";
+	36, VERB: "QUIT";
+	40, VERB: "TAKE";
+	45, VERB: "DROP";
+	100, NOUN: "LAMP";
+	101, NOUN: "ROOM";
+	5, ADJECTIVE: "BRASS";
+}
+LOCATIONS
+{
+	0: "You are in a small dusty room. A brass lamp is on the table.";
+	1: "A narrow corridor running north and south.";
+}
+MESSAGES
+{
+	0: "Taken.";
+	1: "Dropped.";
+	2: "You see a lamp.";
+}
+SYSMESSAGES
+{
+	0: "It is too dark to see anything.";
+	6: "I could not understand any of that.";
+	7: "I cannot go in that direction.";
+	8: "I cannot do that.";
+	14: "You can also see:";
+	21: "You have scored ";
+	22: "%";
+	36: "I now have the ";
+	39: "I have dropped the ";
+	47: "You are carrying:";
+}
+OBJECTS
+{
+	0: "lamp";
+}
+OBJWORDS
+{
+	0: 100, 5;
+}
+INITIALLYAT
+{
+	0: 0;
+}
+OBJWEIGHT
+{
+	0: 1;
+}
+CONNECTIONS
+{
+	0: 14 TO 1;
+	1: 15 TO 0;
+}
+PROCESS_TABLE
+{
+	PROCESS 0
+	{
+		30 0 : MESSAGE 2 ;
+		40 100 : GET 0 ;
+		45 100 : DROP 0 ;
+		36 0 : QUIT ;
+	}
+	PROCESS 1
+	{
+	}
+	PROCESS 2
+	{
+	}
+}
+DEFAULTS
+{
+	CHARSET: 0;
+	INK: 7;
+	PAPER: 0;
+	FLASH: 0;
+	BRIGHT: 0;
+	INVERSE: 0;
+	OVER: 0;
+	BORDER: 0;
+}
+CHARACTERS
+{
+}
+GRAPHICS
+{
+}
